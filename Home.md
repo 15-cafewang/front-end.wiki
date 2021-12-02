@@ -1,5 +1,5 @@
 
-# 📌 팀원소개
+# [📌  팀원소개](https://github.com/15-cafewang/front-end/wiki/Home/)
 
 ### 프론트엔드
 - 이성민

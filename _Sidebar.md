@@ -9,7 +9,7 @@
 - <a href="https://github.com/15-cafewang/front-end/wiki/Convention"> Convention</a>
 
 ### 🧐 고민
-- <a>로그인 상태를 어떻하면 구분할 수 있을까?</a>
+- <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%83%81%ED%83%9C-%EA%B5%AC%EB%B6%84">로그인 상태를 어떻하면 구분할 수 있을까?</a>
 ### ⚽ Trouble Shooting
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%86%A0%ED%81%B0-%EC%9C%A0%ED%9A%A8%EA%B8%B0%EA%B0%84-%EB%AC%B8%EC%A0%9C">로그인 토큰문제</a>
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%AA%A8%EB%8B%AC-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C">모달 관련문제</a>

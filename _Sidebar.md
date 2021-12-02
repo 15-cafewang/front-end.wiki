@@ -10,6 +10,14 @@
 
 ### 🧐 고민
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%83%81%ED%83%9C-%EA%B5%AC%EB%B6%84">로그인 상태를 어떻하면 구분할 수 있을까?</a>
+- <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A6%AC%EB%8D%95%EC%8A%A4-persist%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC">새로고침시에도 현재의 상태를 유지하고싶다면 어떻게해야할까?</a>
+- <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A6%AC%EB%8D%95%EC%8A%A4-persist%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC">최근 검색기록을 유지하려면 어떻게해야할까?</a>
+
+
+
+
+
+
 ### ⚽ Trouble Shooting
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%86%A0%ED%81%B0-%EC%9C%A0%ED%9A%A8%EA%B8%B0%EA%B0%84-%EB%AC%B8%EC%A0%9C">로그인 토큰문제</a>
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%AA%A8%EB%8B%AC-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C">모달 관련문제</a>

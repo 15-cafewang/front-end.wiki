@@ -12,5 +12,5 @@
 - 양희준:https://github.com/gogoheejun
 - 배나영:https://github.com/NayoungBae
 
- ## 🔎 프로젝트 구조
+# 🔎 프로젝트 구조
 ![프로젝트 구조](https://user-images.githubusercontent.com/58588011/144284623-00b5eb9d-4423-46b9-b6a9-ea527288ffeb.png)

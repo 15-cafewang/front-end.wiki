@@ -13,7 +13,7 @@
 ### ⚽ Trouble Shooting
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%86%A0%ED%81%B0-%EC%9C%A0%ED%9A%A8%EA%B8%B0%EA%B0%84-%EB%AC%B8%EC%A0%9C">로그인 토큰문제</a>
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%AA%A8%EB%8B%AC-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C">모달 관련문제</a>
-
+- <a href="https://github.com/15-cafewang/front-end/wiki/onChang%EB%A1%9C-setState-%ED%95%B4%EC%A4%84-%EB%95%8C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C">onChang로 setState 해줄 때 발생한 문제</a>
 ### 🤓 유저 피드백에의한 개선사항
 
 

@@ -6,7 +6,7 @@
 
 ### 📄 Rules 
 
-- <a> Git 컨벤션</a>
+- <a href="https://github.com/15-cafewang/front-end/wiki/Convention"> Convention</a>
 
 ### 🤓 유저 피드백에의한 개선사항
 

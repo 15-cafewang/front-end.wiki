@@ -47,14 +47,8 @@
 
 ## 3. 어떻게 사용되는가
 
-- 전체적인 상황이 다 쓰이는 게시물상세컴포넌트를 예시로 사용하였다.
-- 다른부분보다 어떤 props가 전달되는지만 보면 좋을것같다.
-
-<img width="516" alt="스크린샷 2021-12-20 오후 2 30 38" src="https://user-images.githubusercontent.com/58588011/146716472-ae4c0a76-7788-4b3e-b6ac-d882a6a7e92a.png">
-
-- 컴포넌트에서 팝업을 제어하는데 필요한 요소들을 보여준다. 팝업을 보여줄지 말지결정하는 popUp,
-  어떤 버튼의 이름을 전달할지 결정하는 buttonName, 어떤 메세지를 전달할지를 결정하는 message.
-
+- 전체적인 상황이 전부 적용되는 게시물상세컴포넌트를 예시로 사용하였다.
+- 컴포넌트에서 팝업을 제어하는데 필요한 요소들 [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/70/files/5bf44754121f8760e956419b552bdc5302d4e89e..72c7ae1ad90b8037a1aa52a0402e8a6be0e9ff50#r773323047)
   <br></br>
   <img width="425" alt="스크린샷 2021-12-20 오후 2 30 55" src="https://user-images.githubusercontent.com/58588011/146716498-e8eb2983-90be-44cf-aaea-7f401d5a85ca.png">
 

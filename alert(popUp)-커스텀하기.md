@@ -15,9 +15,7 @@
 
 ## 2.PopUp컴포넌트
 
-### 1) 무엇을 props로 받는가.
-
-<img width="209" alt="스크린샷 2021-12-20 오후 2 13 02" src="https://user-images.githubusercontent.com/58588011/146715080-890ea1d4-77d5-43e9-b2df-d3ad9ddba66b.png">
+### 1) 무엇을 props로 받는가. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/70/files/ccd36da3657bb6a9e7169adbad2e2855f74b837d#r773313103)
 
 - 첫번쨰prop은 popUp부터 설명하자면 이 변수는 현재 유저가 popUp을 요청했을떄 팝업창을 보여주게 해주는 변수다. default값을 false로 유지하여 평소에는 보여주지않다가, 사용자가 예를들어 게시물 수정이나 게시물 작성완료버튼을 클릭했을떄 true로 바꿔줌으로써 보여줄 수있게해준다.
 
@@ -66,17 +64,11 @@
   <br></br>
   <br></br>
 
-### 1) 유저에게 추가적인 요청를 요구하는 popUp
+### 1) 유저에게 추가적인 요청를 요구하는 popUp  [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/70/files/5bf44754121f8760e956419b552bdc5302d4e89e..72c7ae1ad90b8037a1aa52a0402e8a6be0e9ff50#r773317215)
 
 - 아래와같은 팝업을 의미한다.
 
   <img width="373" alt="스크린샷 2021-12-20 오후 3 02 11" src="https://user-images.githubusercontent.com/58588011/146719223-9fa9a078-ac07-4158-8e56-046240e7cf40.png">
-<br></br>
-<br></br>
-
-- 아래 코드는 게시물상세페이지에서 수정과 삭제버튼에 적용된 부분을 보여준다. 윗부분에해당하는 영역이 수정버튼을 눌렀을떄, 아랫부분이 삭제버튼을 눌렀을떄를 buttonName변수를 삼항연산자로 구분하여 어떤 이름을 전달할지를 결정한다. 또한 해당 버튼을 눌렀을떄 어떤 처리를 해줄것인지를 \_onClick함수를통해 전달해준다.
-- 수정페이지를 누르게되면 수정 페이지로 이동을, 삭제버튼을 누르면 서버에 해당게시물을 삭제요청을 보내는 함수다.
-  <img width="610" alt="스크린샷 2021-12-20 오후 2 30 15" src="https://user-images.githubusercontent.com/58588011/146716439-a62dd74c-5937-4163-a28f-537576090e5c.png">
 
 <br></br>
 <br></br>

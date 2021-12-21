@@ -40,24 +40,19 @@
 - 이 방법이 그래도 보편적인 방식같고 기존에 persist를통해 관리하는방법은 진짜 한참을 돌아갔다라는 생각이든다.
   방법은 다음과같다.
 
-### 1. 검색페이지를 담당하는 컴포넌트의 path주소마지막에 변수를 설정해준다.
+### 1. 검색페이지를 담당하는 컴포넌트의 path주소마지막에 변수를 설정해준다. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136#discussion_r773254538)
 
-  <img width="647" alt="스크린샷 2021-12-20 오후 11 59 35" src="https://user-images.githubusercontent.com/58588011/146787484-680b0eb7-e1b0-4a39-a8bf-91da67b6a7fb.png">
-<br></br>
 
 ### 2. 기존에 카페후기메인페이지 or 자유게시판메인페이지에서 검색 아이콘을눌러 검색페이지에 들어올때, 변수에 어디로부터왔는지에대한 문자열을 추가해준다.
-- 카페 후기메인페이지에서 이동했을떄.
+- 카페 후기메인페이지에서 이동했을떄. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136#discussion_r773256355)
 
-<img width="389" alt="스크린샷 2021-12-21 오전 12 01 16" src="https://user-images.githubusercontent.com/58588011/146787740-f6acb5c1-a991-438b-9788-af0a9c4d2fa5.png">
+- 자유게시판 후기메인페이지에서 이동했을떄. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136#discussion_r773256475)
 
-- 자유게시판 후기메인페이지에서 이동했을떄.
-
-<img width="445" alt="스크린샷 2021-12-21 오전 12 01 41" src="https://user-images.githubusercontent.com/58588011/146787811-36336bb2-bb4f-4926-b906-715870708ccb.png">
 <br></br>
 
-### 3. 새로고침시에도 url주소는 유지되기떄문에 useParans훅을 이용하여 해당하는 값을 받아올 수 있어, 이를 활용하여 분기처리시의 기준값으로 설정해주면 되겠다.
+### 3. 새로고침시에도 url주소는 유지되기떄문에 useParans훅을 이용하여 해당하는 값을 받아올 수 있어, 이를 활용하여 분기처리시의 기준값으로 설정해주면 되겠다. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136#discussion_r773257193)
 
-<img width="381" alt="스크린샷 2021-12-21 오전 12 05 45" src="https://user-images.githubusercontent.com/58588011/146788375-3bf5794c-7f0d-4e91-ae9d-1a5b50fc1b0e.png">
+
 
 <br></br>
 <br></br>

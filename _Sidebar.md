@@ -10,7 +10,7 @@
 
 ### 🧐 고민
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%83%81%ED%83%9C-%EA%B5%AC%EB%B6%84">로그인 상태를 어떻하면 구분할 수 있을까?</a>
-- <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A6%AC%EB%8D%95%EC%8A%A4-persist%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC">새로고침시에도 현재의 상태를 유지하고싶다면 어떻게해야할까?</a>
+- <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A6%AC%EB%8D%95%EC%8A%A4-persist%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC#%EB%AC%B8%EC%A0%9C2-%EC%B5%9C%EA%B7%BC-%EA%B2%80%EC%83%89%EA%B8%B0%EB%A1%9D%EC%9D%84-%EC%9C%A0%EC%A7%80%ED%95%98%EB%A0%A4%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C">새로고침시에도 현재의 상태를 유지하고싶다면 어떻게해야할까?</a>
 - <a href="https://github.com/15-cafewang/front-end/wiki/%EB%A6%AC%EB%8D%95%EC%8A%A4-persist%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC#2-%EC%B5%9C%EA%B7%BC-%EA%B2%80%EC%83%89%EA%B8%B0%EB%A1%9D%EC%9D%84-%EC%9C%A0%EC%A7%80%ED%95%98%EB%A0%A4%EB%A9%B4-%EC%96%B4%EB%98%8F%EA%B2%8C%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C">최근 검색기록을 유지하려면 어떻게해야할까?</a>
 
 

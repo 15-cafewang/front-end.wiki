@@ -40,13 +40,13 @@
 - 이 방법이 그래도 보편적인 방식같고 기존에 persist를통해 관리하는방법은 진짜 한참을 돌아갔다라는 생각이든다.
   방법은 다음과같다.
 
-### 1. 검색페이지를 담당하는 컴포넌트의 path주소마지막에 변수를 설정해준다. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136#discussion_r773254538)
+### 1. 검색페이지를 담당하는 컴포넌트의 path주소마지막에 변수를 설정해준다. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136/files/5955ddf95cb5600b98b70357c35fd840e834ef26..6f09fc489f827885e2ebb17be98d8da8712c7571#r773254538)
 
 
 ### 2. 기존에 카페후기메인페이지 or 자유게시판메인페이지에서 검색 아이콘을눌러 검색페이지에 들어올때, 변수에 어디로부터왔는지에대한 문자열을 추가해준다.
-- 카페 후기메인페이지에서 이동했을떄. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136#discussion_r773256355)
+- 카페 후기메인페이지에서 이동했을떄. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136/files/5955ddf95cb5600b98b70357c35fd840e834ef26..6f09fc489f827885e2ebb17be98d8da8712c7571#r773256355)
 
-- 자유게시판 후기메인페이지에서 이동했을떄. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136#discussion_r773256475)
+- 자유게시판 후기메인페이지에서 이동했을떄. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/136/files/5955ddf95cb5600b98b70357c35fd840e834ef26..6f09fc489f827885e2ebb17be98d8da8712c7571#r773256475)
 
 <br></br>
 

@@ -37,9 +37,8 @@
 
 - 두번쨰 구상조건은 아래부분에서 작성했지만 webApi에서 제공하는 setTimeout함수를 이용하여 충족시켰다.
 
-- 세번쨰 구상조건은 팝업이 활성화되어있다면 window객체에 이벤트를 등록하여 키보드 키를 눌렀을떄 실행되는 콜백함수에서 키 정보를 확인후 esc,enter이면 적절한 함수를 호출 시켰다.
-  <img width="522" alt="스크린샷 2021-12-20 오후 3 44 48" src="https://user-images.githubusercontent.com/58588011/146723452-d1fe8807-8f7a-48ff-8e8a-f392eca0b6e7.png">
-
+- 세번쨰 구상조건은 팝업이 활성화되어있다면 window객체에 이벤트를 등록하여 키보드 키를 눌렀을떄 실행되는 콜백함수에서 키 정보를 확인후 esc,enter이면 적절한 함수를 호출 시켰다. [(관련 커밋 링크)](https://github.com/15-cafewang/front-end/pull/75/files/bf3011a547c55db8a0a28aa16d714886585d3fb4#r773337955)
+ 
 <br></br>
 <br></br>
 
@@ -72,16 +71,7 @@
   <br></br>
   <br></br>
 
-- 아래코드는 게시물에 댓글을작성하기위해 등록버튼에해당하는 코드다.
-
-  <img width="392" alt="스크린샷 2021-12-20 오후 2 38 08" src="https://user-images.githubusercontent.com/58588011/146717082-327cc4d0-bbec-4893-85c6-597564624069.png">
-  <br></br>
-  <br></br>
-
-- 우선 아래코드는 addComment(댓글작성에 해당하는 함수)의 전체를 가져오지않고 팝업과 관련된 부분의 코드만 가져왔다.
-- 분기처리를통해 작성된 댓글내용이 없다면 위에서 작성한 alertPopUp함수에 보여주고자하는 내용과 적절한 시간을 설정하여 인자로 전달해준다.
-
-  <img width="385" alt="스크린샷 2021-12-20 오후 2 52 39" src="https://user-images.githubusercontent.com/58588011/146718395-b4252154-53ab-4061-8a7d-127d750032d8.png">
+- 분기처리를통해 작성된 댓글내용이 없다면 위에서 작성한 alertPopUp함수에 보여주고자하는 내용과 적절한 시간을 설정하여 인자로 전달해준다. [(관련 커밋 링크)](https://github.com/15-cafewang/front-end/pull/93/files/d5a36193e8980b94a9ff4b0fec6fca1800e8d6bb..ddd3417e4f10104bf83227c12e13162a961ef81c#r773339726)
 
 # 결론
 

@@ -33,9 +33,7 @@
 
 ### 2) 구상조건을 어떻게 충족시키는가.
 
-- 첫번쨰 구상조건은 isButton변수를통해 &&연산자를사용하여 컴포넌트내에서 분기처리로 해결하였다.
-
-  <img width="488" alt="스크린샷 2021-12-20 오후 3 43 13" src="https://user-images.githubusercontent.com/58588011/146723295-8ecd5fe5-74ea-4d9a-9fb1-b83e7c8a7179.png">
+- 첫번쨰 구상조건은 isButton변수를통해 &&연산자를사용하여 컴포넌트내에서 분기처리로 해결하였다. [(관련 커밋 링크)](https://github.com/15-cafewang/front-end/pull/70/files/ccd36da3657bb6a9e7169adbad2e2855f74b837d#r773332088)
 
 - 두번쨰 구상조건은 아래부분에서 작성했지만 webApi에서 제공하는 setTimeout함수를 이용하여 충족시켰다.
 

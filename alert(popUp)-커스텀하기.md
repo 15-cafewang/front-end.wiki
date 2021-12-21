@@ -15,7 +15,7 @@
 
 ## 2.PopUp컴포넌트
 
-### 1) 무엇을 props로 받는가. [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/70/files/ccd36da3657bb6a9e7169adbad2e2855f74b837d#r773313103)
+### 1) 무엇을 props로 받는가. [(관련 커밋 링크)](https://github.com/15-cafewang/front-end/pull/70/files/ccd36da3657bb6a9e7169adbad2e2855f74b837d#r773313103)
 
 - 첫번쨰prop은 popUp부터 설명하자면 이 변수는 현재 유저가 popUp을 요청했을떄 팝업창을 보여주게 해주는 변수다. default값을 false로 유지하여 평소에는 보여주지않다가, 사용자가 예를들어 게시물 수정이나 게시물 작성완료버튼을 클릭했을떄 true로 바꿔줌으로써 보여줄 수있게해준다.
 
@@ -48,17 +48,16 @@
 ## 3. 어떻게 사용되는가
 
 - 전체적인 상황이 전부 적용되는 게시물상세컴포넌트를 예시로 사용하였다.
-- 컴포넌트에서 팝업을 제어하는데 필요한 요소들 [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/70/files/5bf44754121f8760e956419b552bdc5302d4e89e..72c7ae1ad90b8037a1aa52a0402e8a6be0e9ff50#r773323047)
+- 컴포넌트에서 팝업을 제어하는데 필요한 요소들 [(관련 커밋 링크)](https://github.com/15-cafewang/front-end/pull/70/files/5bf44754121f8760e956419b552bdc5302d4e89e..72c7ae1ad90b8037a1aa52a0402e8a6be0e9ff50#r773323047)
   <br></br>
-  <img width="425" alt="스크린샷 2021-12-20 오후 2 30 55" src="https://user-images.githubusercontent.com/58588011/146716498-e8eb2983-90be-44cf-aaea-7f401d5a85ca.png">
+- 기존의 window에서 제공하는 alert 메서드 처럼 함수화하여 사용하기 [(관련 커밋 링크)](https://github.com/15-cafewang/front-end/pull/70/files/ccd36da3657bb6a9e7169adbad2e2855f74b837d#r773327429)
 
-- 이 힘수는 직접만든 팝업창을 기존에 window객체에서 제공하는 alert메서드 처럼 한줄로 간단하게 작성 하려는 의도와 사용할떄마다 setTimeout함수를 작성하자니 반복되는 코드양이 많을것같아서 만든 함수인데 만들고 사용하려다보니 유저에게 추가적인 요청을 요구하는 팝업을 만들떄는 적용하기가 힘들어서 결국엔 1곳에서 밖에 사용하지 않았다.
-- 함수에대해 설명하자면 우선 보여주고자하는 메세지와 얼마만큼을 보여줄지에해당하는 delay를 인자로 받았다.
+
 
   <br></br>
   <br></br>
 
-### 1) 유저에게 추가적인 요청를 요구하는 popUp  [관련 커밋 링크](https://github.com/15-cafewang/front-end/pull/70/files/5bf44754121f8760e956419b552bdc5302d4e89e..72c7ae1ad90b8037a1aa52a0402e8a6be0e9ff50#r773317215)
+### 1) 유저에게 추가적인 요청를 요구하는 popUp  [(관련 커밋 링크)](https://github.com/15-cafewang/front-end/pull/70/files/5bf44754121f8760e956419b552bdc5302d4e89e..72c7ae1ad90b8037a1aa52a0402e8a6be0e9ff50#r773317215)
 
 - 아래와같은 팝업을 의미한다.
 
